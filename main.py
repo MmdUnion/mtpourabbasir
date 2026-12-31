@@ -72,3 +72,8 @@ async def robots():
 @app.get("/health-app", include_in_schema=False)
 async def health(request: Request):
     return {"status": "ok"}
+
+
+@app.get("/favicon.ico", include_in_schema=False)
+def favicon():
+    return FileResponse("static/favicon.ico")

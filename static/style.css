@@ -261,3 +261,15 @@ footer {
     justify-items: center;
   }
 }
+
+@media (max-width: 640px) {
+  .links.open {
+    animation: fade 0.2s ease;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
